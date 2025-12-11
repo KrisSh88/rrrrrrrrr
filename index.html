@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курс «Основы веб‑дизайна»</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', 'Open Sans', sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        header {
+            background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+            color: white;
+            text-align: center;
+            padding: 120px 0;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin: 40px 0 20px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #F59E0B;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #D97706;
+        }
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .card {
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .reviews-slider {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 0;
+        }
+        .review-card {
+            min-width: 300px;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        form {
+            max-width: 400px;
+            margin: 30px auto;
+        }
+        input, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #D1D5DB;
+            border-radius: 4px;
+        }
+        footer {
+            background-color: #1F2937;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Экран 1: Главный (УТП) -->
+    <header>
+        <div class="container">
+            <h1>Освойте веб‑дизайн за 4 недели — создавайте лендинги с нуля</h1>
+            <p>Практический курс для новичков: от теории до реального макета</p>
+            <a href="#from" class="btn" style="margin-top: 20px;">Войти в аккаунт</a>
+            <a href="#form" class="btn">Начать обучение</a>
+            <p style="margin-top: 20px; font-size: 0.9rem;">Старт 15 января</p>
+        </div>
+    </header>
+
+    <!-- Экран 2: Программа курса -->
+    <section class="container" style="padding: 60px 0;">
+        <h2>Что вы изучите</h2>
+        <div class="program-grid">
+            <div class="card">
+                <h3>Основы композиции и сетки</h3>
+                <p>Научитесь выстраивать гармоничные макеты.</p>
+            </div>
+            <div class="card">
+                <h3>Работа с цветом и типографикой</h3>
+                <p>Подбирайте цвета и шрифты профессионально.</p>
+            </div>
+            <div class="card">
+                <h3>Создание макетов в Figma</h3>
+                <p>Освоите популярный инструмент дизайнеров.</p>
+            </div>
+            <div class="card">
+                <h3>Адаптивный дизайн для мобильных</h3>
+                <p>Делайте сайты удобными на любых устройствах.</p>
+            </div>
+        </div>
+        <a href="#" class="btn">Скачать полную программу</a>
+    </section>
+
+    <!-- Экран 3: Преимущества -->
+    <section style="background-color: #F3F4F6; padding: 60px 0;">
+        <!-- Блок 6: FAQ (часто задаваемые вопросы) -->
+<section class="container" style="padding: 60px 0;">
+  <h2>Часто задаваемые вопросы</h2>
+  <div style="max-width: 800px; margin: 30px auto;">
+    <div style="border-bottom: 1px solid #E5E7EB; padding: 15px 0;">
+      <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Сколько времени нужно уделять курсу?</h3>
+      <p>Достаточно 5–7 часов в неделю: видеоуроки + практические задания.</p>
+    </div>
+    <div style="border-bottom: 1px solid #E5E7EB; padding: 15px 0;">
+      <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Нужен ли опыт в дизайне?</h3>
+      <p>Нет, курс рассчитан на новичков. Всё объясняем с нуля.</p>
+    </div>
+    <div style="border-bottom: 1px solid #E5E7EB; padding: 15px 0;">
+      <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Выдаёте ли сертификат?</h3>
+      <p>Да, электронный сертификат после выполнения всех заданий.</p>
+    </div>
+    <div style="padding: 15px 0;">
+      <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Можно ли оплатить в рассрочку?</h3>
+      <p>Да, доступна оплата частями через банк-партнёр.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Блок 7: Кейсы/примеры работ -->
+<section style="background-color: #F9FAFB; padding: 60px 0;">
+  <div class="container">
+    <h2>Работы наших учеников</h2>
+    <p style="text-align: center; max-width: 700px; margin: 0 auto 30px;">
+      Вот что создали студенты за первые 2 недели обучения
+    </p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+      <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="https://i.pinimg.com/736x/2c/db/58/2cdb5825696baf75a994fbcc744764ae.jpg" alt="Пример работы 1" style="width: 100%; display: block;">
+        <div style="padding: 15px;">
+          <h4 style="margin: 0 0 5px 0;">Лендинг для кофейни</h4>
+          <p style="color: #6B7280; margin: 0;">Катя С., курс январь 2025</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="https://i.pinimg.com/736x/3b/aa/d1/3baad188010f2e220288dcd562a94c6e.jpg" alt="Пример работы 2" style="width: 100%; display: block;">
+        <div style="padding: 15px;">
+          <h4 style="margin: 0 0 5px 0;">Сайт фитнес-тренера</h4>
+          <p style="color: #6B7280; margin: 0;">Максим И., курс январь 2025</p>
+        </div>
+      </div>
+      <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="https://i.pinimg.com/1200x/d4/40/46/d440468e4967de1f19800317172c3125.jpg" alt="Пример работы 3" style="width: 100%; display: block;">
+        <div style="padding: 15px;">
+          <h4 style="margin: 0 0 5px 0;">Макет онлайн-школы</h4>
+          <p style="color: #6B7280; margin: 0;">Кристина Ш., курс январь 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Блок 8: Ограниченное предложение -->
+<section style="background: linear-gradient(45deg, #EF4444, #F59E0B); color: white; text-align: center; padding: 80px 20px;">
+  <div class="container">
+    <h2 
+      style="
+        font-size: 2.2rem;
+        margin-bottom: 20px;
+        opacity: 0;
+        transform: translateY(-20px);
+        animation: fadeIn 0.8s ease-out forwards;
+      "
+    >
+      Специальное предложение!
+    </h2>
+    <p
+      style="
+        font-size: 1.3rem;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        opacity: 0;
+        transform: translateY(-10px);
+        animation: fadeIn 0.8s 0.2s ease-out forwards;
+      "
+    >
+      Запишитесь до 31 января и получите:<br>
+      • скидку 30% на курс<br>
+      • бонусный модуль «Продвинутая анимация в Figma»<br>
+      • личную консультацию с преподавателем
+    </p>
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        opacity: 0;
+        transform: translateY(10px);
+        animation: fadeIn 0.8s 0.4s ease-out forwards;
+      "
+    >
+      <a
+        href="#form"
+        class="btn"
+        style="
+          background-color: white;
+          color: #EF4444;
+          border-radius: 50px;
+          padding: 12px 30px;
+          text-decoration: none;
+          font-weight: bold;
+          transition: all 0.3s ease;
+        "
+        onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 15px rgba(0,0,0,0.2)'"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none'"
+      >
+        Записать со скидкой
+      </a>
+      <a
+        href="#"
+        class="btn"
+        style="
+          background-color: transparent;
+          border: 2px solid white;
+          color: white;
+          border-radius: 50px;
+          padding: 12px 30px;
+          text-decoration: none;
+          font-weight: bold;
+          transition: all 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'; this.style.transform='scale(1.05)'"
+        onmouseout="this.style.backgroundColor='transparent'; this.style.transform='scale(1)'"
+      >
+        Узнать подробности
+      </a>
+    </div>
+    <div
+      style="
+        margin-top: 40px;
+        font-size: 0.9rem;
+        opacity: 0;
+        animation: pulse 2s infinite 1s;
+      "
+    >
+      Осталось мест по акции: <strong>12 из 50</strong>
+    </div>
+  </div>
+
+  <!-- Стили для анимаций -->
+  <style>
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+    }
+  </style>
+</section>
